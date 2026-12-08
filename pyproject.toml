@@ -130,6 +130,7 @@ lint.ignore = [
   "S311",    # Standard pseudo-random generators are not suitable for cryptographic purposes -- FIX ME
   "SIM905",  # Consider using a list literal instead of `str.split` -- DO NOT FIX
   "SLF001",  # Private member accessed: `_Iterator` -- FIX ME
+<<<<<<< HEAD
   "UP037",   # FIX ME
 ]
 lint.per-file-ignores."data_structures/*" = [
@@ -145,6 +146,10 @@ lint.per-file-ignores."data_structures/binary_tree/binary_search_tree.py" = [
 lint.per-file-ignores."data_structures/hash*" = [
   "ANN002", # Missing type annotation for `*args`
   "ANN003", # Missing type annotation for `**kwargs`
+=======
+  "SIM905",  # Consider using a list literal instead of `str.split` -- DO NOT FIX
+  "UP038",   # Use `X | Y` in `{}` call instead of `(X, Y)` -- DO NOT FIX
+>>>>>>> eacc730d ([pre-commit.ci] pre-commit autoupdate)
 ]
 lint.per-file-ignores."data_structures/hashing/tests/test_hash_map.py" = [
   "BLE001",
