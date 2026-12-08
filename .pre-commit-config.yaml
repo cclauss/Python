@@ -21,6 +21,15 @@ repos:
     hooks:
       - id: auto-walrus
 
+<<<<<<< HEAD
+=======
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.11.0
+    hooks:
+      - id: ruff
+      - id: ruff-format
+
+>>>>>>> eacc730d ([pre-commit.ci] pre-commit autoupdate)
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
     hooks:
@@ -60,7 +69,11 @@ repos:
       - id: uv-lock
 
   - repo: https://github.com/abravalheri/validate-pyproject
+<<<<<<< HEAD
     rev: "v0.27"
+=======
+    rev: v0.24
+>>>>>>> eacc730d ([pre-commit.ci] pre-commit autoupdate)
     hooks:
       - id: validate-pyproject
 

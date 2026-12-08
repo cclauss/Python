@@ -36,8 +36,11 @@ LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 
 def get_letter_count(message: str) -> dict[str, int]:
+<<<<<<< HEAD
     """get_letter_count() takes message as a parameter, which should be a string.
     It returns a dictionary where the string is a key and an integer is a value."""
+=======
+>>>>>>> eacc730d ([pre-commit.ci] pre-commit autoupdate)
     letter_count = dict.fromkeys(string.ascii_uppercase, 0)
     for letter in message.upper():
         if letter in LETTERS:
